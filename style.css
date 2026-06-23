@@ -1,0 +1,1016 @@
+/* === ROOT DEFINISI VARIABLE PALETTE WARNA THEME COFFEE & GOLD === */
+:root {
+  --coffe-dark: #241511;
+  --coffe-medium: #52362b;
+  --coffe-light: #8c6858;
+  --coffe-accent: #cca085;
+  --coffe-cream: #fbf8f3;
+  --coffe-gold: #d4af37;
+  --text-dark: #201715;
+  --text-light: #f8f9fa;
+  --card-bg: #1e1815;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--coffe-cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* === NAVIGATION HEADER STYLE === */
+header {
+  background: #111010;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  padding: 15px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-icon {
+  color: var(--coffe-gold);
+  font-size: 26px;
+}
+
+.logo-text {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--text-light);
+}
+
+.logo-text span {
+  color: var(--coffe-gold);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #cccccc;
+  font-weight: 600;
+  font-size: 15px;
+  position: relative;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--coffe-gold);
+}
+
+nav a:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--coffe-gold);
+  transition: width 0.3s ease;
+}
+
+nav a:hover:after,
+nav a.active:after {
+  width: 100%;
+}
+
+.menu-toggle {
+  display: none;
+  color: var(--text-light);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* === GLOBAL BUTTON STATES === */
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--coffe-gold);
+  color: #111;
+}
+
+.btn-primary:hover {
+  background: #f1c40f;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-light);
+  border: 2px solid var(--coffe-gold);
+}
+
+.btn-secondary:hover {
+  background: var(--coffe-gold);
+  color: #111;
+  transform: translateY(-2px);
+}
+
+/* === HERO SECTION STYLE === */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #1f1411 0%, #0c0807 100%);
+  color: var(--text-light);
+  padding-top: 90px;
+}
+
+.hero-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-subtitle {
+  color: var(--coffe-gold);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-title {
+  font-size: clamp(32px, 5vw, 56px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero-title span {
+  color: var(--coffe-gold);
+}
+
+.hero-text {
+  color: #bbbbbb;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 420px;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.5));
+}
+
+/* === PRODUCT SHOWCASE HOMEPAGE GRID === */
+.products {
+  padding: 100px 0;
+  background-color: #161413;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 60px;
+}
+
+.section-subtitle {
+  color: var(--coffe-gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  color: var(--text-light);
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.section-desc {
+  color: #aaaaaa;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+  border: 1px solid #2a221f;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--coffe-gold);
+}
+
+.product-img {
+  height: 250px;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.06);
+}
+
+.product-info {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-title {
+  color: var(--text-light);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.product-desc {
+  color: #aaaaaa;
+  font-size: 14px;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.product-price {
+  color: var(--coffe-gold);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.price-unit {
+  font-size: 12px;
+  color: #888888;
+}
+
+.rating {
+  color: var(--coffe-gold);
+  font-weight: 600;
+}
+
+.btn-order,
+.btn-card-action {
+  width: 100%;
+  background: transparent;
+  color: var(--coffe-gold);
+  border: 1px solid var(--coffe-gold);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-order:hover,
+.btn-card-action:hover {
+  background: var(--coffe-gold);
+  color: #111;
+}
+
+/* === SUB PAGES BANNER STYLE === */
+.page-header {
+  position: relative;
+  height: 40vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+    url("https://www.image2url.com/r2/default/images/1782207102599-d530a7f7-d4f0-40a0-9380-b98484ed654d.png")
+      center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--text-light);
+  padding-top: 80px;
+}
+
+.header-content h1 {
+  font-size: clamp(28px, 4vw, 44px);
+  color: var(--coffe-gold);
+  margin-top: 10px;
+}
+
+/* === ABOUT LAYOUT STYLE === */
+.about {
+  padding: 80px 0;
+  background: #1a1513;
+  color: var(--text-light);
+}
+
+.about-text-block {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.part-1 {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: var(--text-light);
+}
+
+.part-2 {
+  font-size: 15px;
+  color: #cccccc;
+  line-height: 1.7;
+}
+
+/* VISI MISI STYLE */
+.vision-mission {
+  padding: 80px 0;
+  background: #110f0e;
+  color: white;
+}
+
+.section-title-center {
+  text-align: center;
+  color: var(--coffe-gold);
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.vm-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.vm-box {
+  background: #1c1816;
+  padding: 35px;
+  border-radius: 12px;
+  border: 1px solid #2d2420;
+}
+
+.vm-box h3 {
+  color: var(--coffe-gold);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.vm-box ul {
+  padding-left: 20px;
+}
+
+.vm-box li {
+  margin-bottom: 10px;
+}
+
+/* LAYOUT AKTIVITAS WORKSHOP */
+.activity-section {
+  padding: 80px 0;
+  background: #161413;
+  text-align: center;
+  color: white;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.activity-card {
+  background: #201a18;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #302622;
+}
+
+.activity-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.activity-card h3 {
+  color: var(--coffe-gold);
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.activity-card p {
+  padding: 0 20px 20px;
+  font-size: 14px;
+  color: #bbbbbb;
+}
+
+/* === DETAIL PAGE AND INTERACTIVE PRICING FORM === */
+.detail {
+  padding: 80px 0;
+  background: #161413;
+  color: white;
+  border-bottom: 1px solid #26201e;
+}
+
+.detail-container {
+  display: grid;
+  grid-template-columns: 320px 1fr 320px;
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.detail-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.detail-text h1 {
+  font-size: 36px;
+  color: var(--coffe-gold);
+  margin-bottom: 15px;
+}
+
+.detail-slogan h3 {
+  font-style: italic;
+  color: var(--coffe-accent);
+  margin: 15px 0;
+  font-size: 16px;
+  border-left: 3px solid var(--coffe-gold);
+  padding-left: 10px;
+}
+
+.spec-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.spec-list li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.spec-list i {
+  color: var(--coffe-gold);
+  margin-right: 8px;
+}
+
+/* INTERACTIVE DROPDOWN STYLE */
+.detail-right-form {
+  background: #201a18;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #332824;
+}
+
+.detail-right-form h3 {
+  font-size: 18px;
+  color: var(--text-light);
+  margin-bottom: 20px;
+  border-bottom: 1px solid #332824;
+  padding-bottom: 10px;
+}
+
+.detail-right-form label {
+  display: block;
+  font-size: 12px;
+  color: #aaaaaa;
+  margin-bottom: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.detail-right-form select {
+  width: 100%;
+  padding: 10px;
+  background: #110e0d;
+  border: 1px solid #443530;
+  color: white;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-family: inherit;
+  outline: none;
+}
+
+.detail-right-form select:focus {
+  border-color: var(--coffe-gold);
+}
+
+.price-display-box {
+  background: #110e0d;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.price-display-box span {
+  font-size: 13px;
+  color: #888888;
+}
+
+.price-display-box .price {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--coffe-gold);
+  margin-top: 5px;
+}
+
+/* === CONTACT PAGE & WIDGET LAYOUT === */
+.contact-page {
+  padding: 100px 0;
+  background: #161413;
+  color: white;
+}
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 50px;
+}
+
+.contact-left h1 {
+  font-size: 36px;
+  color: var(--coffe-gold);
+  margin: 15px 0;
+}
+
+.contact-desc {
+  color: #aaaaaa;
+  margin-bottom: 35px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.contact-row i {
+  color: var(--coffe-gold);
+  font-size: 22px;
+  margin-top: 4px;
+}
+
+.contact-row strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.contact-row p {
+  color: #bbbbbb;
+  font-size: 14px;
+}
+
+/* MOCKUP CHAT BOX CUSTOMER SERVICE */
+.chat-box {
+  background: #201a18;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #332824;
+}
+
+.chat-header {
+  background: #2d2421;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #3c302c;
+}
+
+.avatar-dot-active {
+  width: 10px;
+  height: 10px;
+  background: #2ecc71;
+  border-radius: 50%;
+}
+
+.chat-body {
+  padding: 25px 20px;
+  background: #161211;
+  font-size: 14px;
+  color: #dddddd;
+}
+
+.chat-actions-wrapper {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-btn {
+  display: block;
+  padding: 12px;
+  background: #2ecc71;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.chat-btn.secondary {
+  background: #332824;
+  color: #cccccc;
+  border: 1px solid #443530;
+}
+
+.chat-btn:hover {
+  opacity: 0.9;
+}
+
+/* === GLOBAL FOOTER COMPONENT === */
+footer {
+  background: #0b0a0a;
+  color: #888888;
+  padding: 60px 0 20px;
+  border-top: 2px solid #1c1817;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 40px;
+}
+
+.footer-column h3 {
+  color: var(--text-light);
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.footer-column p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: var(--coffe-gold);
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: white;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+  font-size: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-links i {
+  color: var(--coffe-gold);
+  margin-top: 3px;
+}
+
+.footer-links a {
+  color: var(--coffe-accent);
+  text-decoration: none;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #1c1817;
+  font-size: 13px;
+}
+
+/* === MEDIA QUERIES RESPONSIVE MOBILE VIEW === */
+@media (max-width: 1024px) {
+  .detail-container {
+    grid-template-columns: 1fr;
+  }
+  .detail-left-side {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    background: #111010;
+    padding: 20px;
+    border-radius: 8px;
+    gap: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  }
+
+  .nav-buttons {
+    display: none; /* Sembunyikan tombol WA header di mobile agar rapi */
+  }
+
+  .hero-wrapper,
+  .vm-container,
+  .contact-wrapper,
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+
+  .page-header {
+    height: 30vh;
+  }
+}
+/* === TAMBAHAN STYLE UNTUK SOCIAL LINK & MAPS DI HALAMAN KONTAK === */
+.contact-social-link {
+  color: var(--coffe-accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  font-weight: 500;
+}
+
+.contact-social-link:hover {
+  color: var(--coffe-gold);
+  text-decoration: underline;
+}
+
+.map-section {
+  margin-top: 60px;
+  border-top: 1px solid #332824;
+  padding-top: 40px;
+}
+
+.map-header {
+  margin-bottom: 20px;
+}
+
+.map-header h2 {
+  color: var(--coffe-gold);
+  font-size: 24px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.map-header p {
+  color: #bbbbbb;
+  font-size: 14px;
+}
+
+.map-responsive {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 2px solid #332824;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.map-responsive iframe {
+  display: block;
+  filter: grayscale(20%) contrast(110%); /* Memberikan kesan visual agak dark/match ke tema */
+  transition: filter 0.3s ease;
+}
+
+.map-responsive iframe:hover {
+  filter: grayscale(0%) contrast(100%);
+}
+/* === MICRO-INTERACTION ANIMATIONS FOR PRODUCTS PAGE === */
+
+/* Efek saat form pilihan select di-hover */
+.detail-right-form select {
+  transition: all 0.3s ease;
+}
+
+.detail-right-form select:hover {
+  border-color: var(--coffe-accent);
+  background: #191412;
+}
+
+/* Animasi ketika box grup ukuran anak/dewasa muncul mendadak */
+.size-wrapper {
+  animation: slideDownFade 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes slideDownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Efek transisi halus teks harga ketika berubah nominalnya */
+.price-display-box .price {
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Animasi scale subtle pada gambar katalog ketika tersorot mouse */
+.detail-left-side {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.detail-img {
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.detail-left-side:hover .detail-img {
+  transform: scale(1.04) rotate(0.5deg);
+}
+/* === ANIMAASI KHUSUS UNTUK HALAMAN ABOUT === */
+
+/* Efek Hover untuk Box Visi & Misi */
+.vm-box {
+  transition:
+    transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.vm-box:hover {
+  transform: translateY(-8px);
+  border-color: var(--coffe-gold);
+  box-shadow: 0 12px 30px rgba(214, 175, 55, 0.15);
+}
+
+/* Animasi Putaran Halus Ikon Visi/Misi saat Box Tersorot */
+.vm-box:hover .animate-icon {
+  animation: pulseIcon 0.6s ease-in-out infinite alternate;
+  color: var(--text-light);
+}
+
+@keyframes pulseIcon {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.18);
+    color: var(--coffe-gold);
+  }
+}
+
+.text-gold {
+  color: var(--coffe-gold);
+  margin-right: 8px;
+}
+
+/* Efek Pembungkus Gambar Alur Kerja (Activity) */
+.activity-img-wrapper {
+  overflow: hidden;
+  position: relative;
+  height: 200px;
+}
+
+.activity-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Efek Zoom Gambar & Angkat Kartu Kerja */
+.activity-card {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--coffe-gold);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.activity-card:hover .activity-img-wrapper img {
+  transform: scale(1.08);
+}
+
+/* Style list misi kostumisasi */
+.vm-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.vm-box li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}

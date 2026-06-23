@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Produk - W.Clothing</title>
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header Navigation -->
+    <header>
+      <div class="container header-container">
+        <a href="index.html" class="logo">
+          <i class="fa-solid fa-shirt logo-icon"></i>
+          <div class="logo-text">W<span>.Clothing</span></div>
+        </a>
+        <div class="menu-toggle" id="menuToggle">☰</div>
+        <nav id="navMenu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-buttons">
+          <a
+            href="https://wa.me/6285742025175"
+            target="_blank"
+            class="btn btn-primary"
+            >Pesan Sekarang</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Header Hero Sub-page -->
+    <section class="page-header">
+      <div class="overlay"></div>
+      <div class="header-content">
+        <p class="breadcrumb" data-aos="fade-down">Home / Produk</p>
+        <h1 class="header-animate" data-aos="zoom-in" data-aos-delay="200">
+          Katalog & Kalkulator Harga
+        </h1>
+      </div>
+    </section>
+
+    <!-- Section Product Detail 1: Screen Printing -->
+    <section
+      id="screen"
+      class="detail product-block"
+      data-base-price="65000"
+      data-product-name="Screen Printing (Manual)"
+    >
+      <div class="detail-container">
+        <!-- Kiri (Gambar dengan Animasi Fade Right) -->
+        <div
+          class="detail-left-side"
+          data-aos="fade-right"
+          data-aos-duration="1200"
+        >
+          <img
+            src="https://www.image2url.com/r2/default/images/1782205564627-f2db804f-9cc1-400f-9443-8b955f209a38.jpg"
+            class="detail-img"
+            alt="Screen Printing"
+            onerror="
+              this.src =
+                'https://via.placeholder.com/400x400?text=Screen+Printing'
+            "
+          />
+        </div>
+
+        <!-- Tengah (Informasi Teks dengan Animasi Fade Up) -->
+        <div class="detail-text" data-aos="fade-up" data-aos-delay="200">
+          <h1>Screen Printing</h1>
+          <p>
+            Technique sablon manual legendaris menggunakan media screen khusus
+            dan pasta tinta premium. Sangat ideal untuk pembuatan baju dalam
+            jumlah besar (komunitas, panitia event, merchandise brand) karena
+            daya rekatnya yang luar biasa pekat dan tahan lama.
+          </p>
+          <div class="detail-slogan" data-aos="fade-right" data-aos-delay="400">
+            <h3>"Cocok kanggo produksi akeh, awet lan warnane pekat."</h3>
+          </div>
+          <ul class="spec-list">
+            <li data-aos="fade-up" data-aos-delay="450">
+              <i class="fa-solid fa-circle-check"></i> Minimal Order: 24 Pcs
+            </li>
+            <li data-aos="fade-up" data-aos-delay="500">
+              <i class="fa-solid fa-circle-check"></i> Estimasi Kerja: 3 - 5
+              Hari Kerja
+            </li>
+            <li data-aos="fade-up" data-aos-delay="550">
+              <i class="fa-solid fa-circle-check"></i> Direkomendasikan: Kaos
+              Kelas, Komunitas, Brand Lokal
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kanan (Kalkulator Form dengan Animasi Fade Left) -->
+        <div
+          class="detail-right-form"
+          data-aos="fade-left"
+          data-aos-duration="1200"
+          data-aos-delay="300"
+        >
+          <h3>Kalkulasi Pesanan</h3>
+
+          <label>Kategori Ukuran</label>
+          <select class="kategori-select">
+            <option value="">-- Pilih Kategori --</option>
+            <option value="dewasa">Dewasa</option>
+            <option value="anak">Anak</option>
+          </select>
+
+          <!-- Wrapper Pilihan Ukuran Dewasa -->
+          <div class="size-wrapper dewasa-size-group" style="display: none">
+            <label>Pilih Ukuran Dewasa</label>
+            <select class="size-select">
+              <option value="0">S (Standar)</option>
+              <option value="5000">M (+Rp 5.000)</option>
+              <option value="10000">L (+Rp 10.000)</option>
+              <option value="15000">XL (+Rp 15.000)</option>
+            </select>
+          </div>
+
+          <!-- Wrapper Pilihan Ukuran Anak -->
+          <div class="size-wrapper anak-size-group" style="display: none">
+            <label>Pilih Ukuran Anak</label>
+            <select class="size-anak-select">
+              <option value="0">XS (Anak)</option>
+              <option value="3000">S (Anak +Rp 3.000)</option>
+              <option value="5000">M (Anak +Rp 5.000)</option>
+              <option value="7000">L (Anak +Rp 7.000)</option>
+            </select>
+          </div>
+
+          <label>Model Potongan Lengan</label>
+          <select class="lengan-select">
+            <option value="0">Lengan Pendek</option>
+            <option value="8000">Lengan Panjang (+Rp 8.000)</option>
+          </select>
+
+          <label>Material / Bahan Kaos</label>
+          <select class="material-select">
+            <option value="0">Cotton Combed 30s</option>
+            <option value="10000">Cotton Combed 24s Heavy (+Rp 10.000)</option>
+            <option value="20000">Premium Bamboo Cotton (+Rp 20.000)</option>
+          </select>
+
+          <div class="price-display-box dynamic-pulse">
+            <span>Estimasi Harga per Pcs:</span>
+            <div class="price">Rp 65.000</div>
+          </div>
+
+          <div class="detail-buttons">
+            <a href="#" class="btn btn-primary whatsapp-order-btn"
+              ><i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Product Detail 2: DTF Printing -->
+    <section
+      id="DTF"
+      class="detail product-block"
+      data-base-price="55000"
+      data-product-name="DTF Printing (Digital)"
+    >
+      <div class="detail-container">
+        <!-- Kiri (Gambar dengan Animasi Fade Right) -->
+        <div
+          class="detail-left-side"
+          data-aos="fade-right"
+          data-aos-duration="1200"
+        >
+          <img
+            src="https://www.image2url.com/r2/default/images/1782205689949-573453c5-4c68-43b7-a396-d064b0612365.jpg"
+            class="detail-img"
+            alt="DTF Printing"
+            onerror="
+              this.src = 'https://via.placeholder.com/400x400?text=DTF+Printing'
+            "
+          />
+        </div>
+
+        <!-- Tengah (Informasi Teks dengan Animasi Fade Up) -->
+        <div class="detail-text" data-aos="fade-up" data-aos-delay="200">
+          <h1>DTF Printing</h1>
+          <p>
+            Solusi sablon digital modern Direct-to-Film dengan mesin
+            berteknologi mutakhir. Sempurna untuk mencetak desain gambar
+            full-color foto, desain rumit dengan gradasi warna halus tanpa ada
+            batasan minimum pengerjaan baju.
+          </p>
+          <div class="detail-slogan" data-aos="fade-right" data-aos-delay="400">
+            <h3>"Bisa satuan, warnane komplit, proses sedino dadi!"</h3>
+          </div>
+          <ul class="spec-list">
+            <li data-aos="fade-up" data-aos-delay="450">
+              <i class="fa-solid fa-circle-check"></i> Minimal Order: Bisa
+              Satuan (1 Pcs)
+            </li>
+            <li data-aos="fade-up" data-aos-delay="500">
+              <i class="fa-solid fa-circle-check"></i> Estimasi Kerja: 1 - 2
+              Hari Kerja
+            </li>
+            <li data-aos="fade-up" data-aos-delay="550">
+              <i class="fa-solid fa-circle-check"></i> Direkomendasikan: Kado
+              Custom, Desain Foto, Sampel Brand
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kanan (Kalkulator Form dengan Animasi Fade Left) -->
+        <div
+          class="detail-right-form"
+          data-aos="fade-left"
+          data-aos-duration="1200"
+          data-aos-delay="300"
+        >
+          <h3>Kalkulasi Pesanan</h3>
+
+          <label>Kategori Ukuran</label>
+          <select class="kategori-select">
+            <option value="">-- Pilih Kategori --</option>
+            <option value="dewasa">Dewasa</option>
+            <option value="anak">Anak</option>
+          </select>
+
+          <div class="size-wrapper dewasa-size-group" style="display: none">
+            <label>Pilih Ukuran Dewasa</label>
+            <select class="size-select">
+              <option value="0">S (Standar)</option>
+              <option value="5000">M (+Rp 5.000)</option>
+              <option value="10000">L (+Rp 10.000)</option>
+              <option value="15000">XL (+Rp 15.000)</option>
+            </select>
+          </div>
+
+          <div class="size-wrapper anak-size-group" style="display: none">
+            <label>Pilih Ukuran Anak</label>
+            <select class="size-anak-select">
+              <option value="0">XS (Anak)</option>
+              <option value="3000">S (Anak +Rp 3.000)</option>
+              <option value="5000">M (Anak +Rp 5.000)</option>
+              <option value="7000">L (Anak +Rp 7.000)</option>
+            </select>
+          </div>
+
+          <label>Model Potongan Lengan</label>
+          <select class="lengan-select">
+            <option value="0">Lengan Pendek</option>
+            <option value="8000">Lengan Panjang (+Rp 8.000)</option>
+          </select>
+
+          <label>Material / Bahan Kaos</label>
+          <select class="material-select">
+            <option value="0">Cotton Combed 30s</option>
+            <option value="10000">Cotton Combed 24s Heavy (+Rp 10.000)</option>
+            <option value="20000">Premium Bamboo Cotton (+Rp 20.000)</option>
+          </select>
+
+          <div class="price-display-box dynamic-pulse">
+            <span>Estimasi Harga per Pcs:</span>
+            <div class="price">Rp 55.000</div>
+          </div>
+
+          <div class="detail-buttons">
+            <a href="#" class="btn btn-primary whatsapp-order-btn"
+              ><i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="copyright">
+        &copy; 2026 W.Clothing Sablon & Konveksi. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
